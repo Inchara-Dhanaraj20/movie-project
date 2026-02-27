@@ -1,0 +1,20 @@
+{
+  "name": "session3",
+  "version": "1.0.0",
+  "description": "This is the Movie Searching Project using API.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "Inchara-Dhanaraj20"
+  },
+  "author": "INCHARA DHANARAJ",
+  "license": "MIT",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
